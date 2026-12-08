@@ -11,13 +11,29 @@
     main { max-width: 44rem; margin-inline: auto; padding: clamp(2.5rem, 12vw, 8rem) 1.5rem; }
     h1 { margin: 0 0 1.5rem; font: 700 clamp(2rem, 6vw, 3.5rem)/1.12 Georgia, serif; text-wrap: balance; }
     p { margin: 0; }
+    h2 { margin: 2rem 0 .4rem; font: 700 1.6rem/1.2 Georgia, serif; }
+    .authors { font-weight: 600; }
+    .affiliations { font-size: .9rem; padding-left: 1.4rem; }
+    .preprint { margin-top: 2rem; }
     a { color: #563274; text-underline-offset: .2em; }
   </style>
 </head>
 <body>
   <main>
     <h1>Quantum numbers for machine learning of quantum states</h1>
-    <p>Preprint coming soon.</p>
+    <p class="authors">Thomas Schnake<sup>1–3</sup>, Alastair J. A. Price<sup>1–3</sup>, and O. Anatole von Lilienfeld<sup>1–5</sup></p>
+    <ol class="affiliations" aria-label="Author affiliations">
+      <li>Department of Chemistry, University of Toronto, Toronto, Ontario, Canada</li>
+      <li>Vector Institute for Artificial Intelligence, Toronto, Ontario, Canada</li>
+      <li>Acceleration Consortium, University of Toronto, Toronto, Ontario, Canada</li>
+      <li>Department of Materials Science and Engineering, University of Toronto, Toronto, Ontario, Canada</li>
+      <li>Department of Physics, University of Toronto, Toronto, Ontario, Canada</li>
+    </ol>
+    <section aria-labelledby="abstract">
+      <h2 id="abstract">Abstract</h2>
+      <p>Quantum numbers provide a well established characterization of eigenstates of Schrödinger's equation, yet their use in machine learning (ML) models has remained underexplored. Many models used in molecular science represent smooth functions, even when the high-dimensional observable label surfaces they learn contain kinks or discontinuities. We show that symmetry-based quantum numbers (SQN) identify smooth property branches for eigenvalues and forces along relevant distortion vectors more effectively than standard methods such as overlap tracking. Combined with the electronic Hamiltonian spectrum, SQN also support the prediction of molecular configurations. Incorporating SQN during training reduces prediction errors by several orders of magnitude across various downstream learning tasks. We demonstrate this approach for excited states of a particle in a box, molecular orbital energies and forces in benzene and its BN-doped derivatives, and ground- and excited-state branches along the approach of two cis-2-butene molecules on a [2+2] cycloaddition path.</p>
+    </section>
+    <p class="preprint">Preprint coming soon.</p>
   </main>
 </body>
 </html>
